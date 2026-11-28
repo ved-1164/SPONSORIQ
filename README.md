@@ -1,8 +1,9 @@
 # SPONSORIQ — AI-Powered Sponsorship Growth Intelligence Platform
 **Competition:** RISA Growth APM Competition | Challenge B: Sponsorship Growth  
-**Target Event:** CampusFest 2025 (Fictional 2-Day College Festival, 12–13 April 2025, Tier 1 Indian Metro, Currency: INR)  
-**UI Reference:** Inspired by **[RISA | AI Operating System for Oncology](https://www.risalabs.ai/)**  
-**Technology Stack:** React 18 + Vite + Tailwind CSS + Recharts + FastAPI (Python 3.11) + SQLAlchemy + Supabase PostgreSQL + Groq API  
+**Target Event:** Fugacity 2026 (Two-Day Collegiate Festival, 12–13 April 2026, Tier-1 Metro, Currency: INR)  
+**Live Application URL:** [https://sponsoriq.onrender.com](https://sponsoriq.onrender.com)  
+**UI Design Reference:** Dribbble Twisty Finance Dashboard for Income Tracking  
+**Technology Stack:** React 18 + Vite + Tailwind CSS + Recharts + FastAPI (Python 3.11) + SQLAlchemy + Groq Cloud API  
 
 ---
 
@@ -136,14 +137,9 @@ python -m pytest backend/tests/ -v -s
 
 ---
 
-## 6. Project Documentation Index
+## 6. Live Deployment & Submission Links
 
-- 📄 [ASSIGNMENT_REQUIREMENTS.md](file:///c:/Users/VEDANT%20PAWAR/OneDrive/Documents/I'mbesideyou%20task%20folder/SPONSORIQ/ASSIGNMENT_REQUIREMENTS.md)
-- 📄 [DATA_DICTIONARY.md](file:///c:/Users/VEDANT%20PAWAR/OneDrive/Documents/I'mbesideyou%20task%20folder/SPONSORIQ/DATA_DICTIONARY.md)
-- 📄 [DATA_INTEGRITY_REPORT.md](file:///c:/Users/VEDANT%20PAWAR/OneDrive/Documents/I'mbesideyou%20task%20folder/SPONSORIQ/DATA_INTEGRITY_REPORT.md)
-- 📄 [DATA_CLEANING_SPECIFICATION.md](file:///c:/Users/VEDANT%20PAWAR/OneDrive/Documents/I'mbesideyou%20task%20folder/SPONSORIQ/DATA_CLEANING_SPECIFICATION.md)
-- 📄 [ARCHITECTURE.md](file:///c:/Users/VEDANT%20PAWAR/OneDrive/Documents/I'mbesideyou%20task%20folder/SPONSORIQ/ARCHITECTURE.md)
-- 📄 [METRIC_DEFINITIONS.md](file:///c:/Users/VEDANT%20PAWAR/OneDrive/Documents/I'mbesideyou%20task%20folder/SPONSORIQ/METRIC_DEFINITIONS.md)
-- 📄 [AI_DOCUMENTATION.md](file:///c:/Users/VEDANT%20PAWAR/OneDrive/Documents/I'mbesideyou%20task%20folder/SPONSORIQ/AI_DOCUMENTATION.md)
-- 📄 [TEST_REPORT.md](file:///c:/Users/VEDANT%20PAWAR/OneDrive/Documents/I'mbesideyou%20task%20folder/SPONSORIQ/TEST_REPORT.md)
-- 📄 [PROJECT_STATUS.md](file:///c:/Users/VEDANT%20PAWAR/OneDrive/Documents/I'mbesideyou%20task%20folder/SPONSORIQ/PROJECT_STATUS.md)
+- **Live Working Product:** [https://sponsoriq.onrender.com](https://sponsoriq.onrender.com)
+- **API Documentation (Swagger UI):** [https://sponsoriq.onrender.com/docs](https://sponsoriq.onrender.com/docs)
+- **Health Check Endpoint:** [https://sponsoriq.onrender.com/health](https://sponsoriq.onrender.com/health)
+- **GitHub Repository:** [https://github.com/ved-1164/SPONSORIQ](https://github.com/ved-1164/SPONSORIQ)
