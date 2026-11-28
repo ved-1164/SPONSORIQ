@@ -1,0 +1,250 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #94A3B8;
+    color: #161B26;
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background-image: radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.2) 0%, transparent 60%);
+    min-height: 100vh;
+  }
+}
+
+/* Custom soft scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #EBEFF3;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Twisty Card & Surface utilities */
+.twisty-card {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(226, 232, 240, 0.7);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px -5px rgba(22, 27, 38, 0.05);
+  transition: all 0.2s ease;
+}
+.twisty-card:hover {
+  box-shadow: 0 20px 40px -10px rgba(22, 27, 38, 0.08);
+  border-color: rgba(203, 213, 225, 0.8);
+}
+.twisty-pill {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+/* Glassmorphic card styling backward compatibility */
+.risa-card {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  border-radius: 22px;
+  box-shadow: 0 10px 30px -5px rgba(22, 27, 38, 0.05);
+  transition: all 0.2s ease;
+}
+.risa-card:hover {
+  border-color: #CBD5E1;
+}
+.risa-card-glow {
+  border-color: rgba(232, 84, 38, 0.4);
+  box-shadow: 0 4px 12px rgba(232, 84, 38, 0.1);
+}
+
+/* ============================================================ */
+/* CHATBOT RICH MARKDOWN STYLES (TWISTY LIGHT CLEAN EXPERIENCE) */
+/* ============================================================ */
+.chat-markdown {
+  color: #1E293B;
+  font-size: 0.825rem;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+.chat-markdown p {
+  margin-top: 0.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.chat-markdown p:first-child {
+  margin-top: 0;
+}
+
+.chat-markdown p:last-child {
+  margin-bottom: 0;
+}
+
+.chat-markdown strong, 
+.chat-markdown b {
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.chat-markdown em,
+.chat-markdown i {
+  font-style: italic;
+  color: #475569;
+}
+
+.chat-markdown h1 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-top: 0.9rem;
+  margin-bottom: 0.45rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.chat-markdown h2 {
+  font-size: 1.025rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-top: 0.85rem;
+  margin-bottom: 0.4rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.chat-markdown h3 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #E85426;
+  margin-top: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+
+.chat-markdown h4 {
+  font-size: 0.825rem;
+  font-weight: 600;
+  color: #1E293B;
+  margin-top: 0.6rem;
+  margin-bottom: 0.25rem;
+}
+
+.chat-markdown ul {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  margin-top: 0.35rem;
+  margin-bottom: 0.6rem;
+}
+
+.chat-markdown ol {
+  list-style-type: decimal;
+  padding-left: 1.25rem;
+  margin-top: 0.35rem;
+  margin-bottom: 0.6rem;
+}
+
+.chat-markdown li {
+  margin-top: 0.2rem;
+  margin-bottom: 0.2rem;
+  line-height: 1.55;
+  color: #334155;
+}
+
+.chat-markdown li strong {
+  color: #0F172A;
+}
+
+/* Tables in Chatbot */
+.chat-markdown table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 0.6rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.75rem;
+  text-align: left;
+}
+
+.chat-markdown th {
+  background-color: #F8FAFC;
+  color: #0F172A;
+  font-weight: 600;
+  padding: 0.55rem 0.75rem;
+  border-bottom: 2px solid #CBD5E1;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+
+.chat-markdown td {
+  padding: 0.45rem 0.75rem;
+  border-bottom: 1px solid #E2E8F0;
+  color: #1E293B;
+  vertical-align: top;
+}
+
+.chat-markdown tr:last-child td {
+  border-bottom: none;
+}
+
+.chat-markdown tbody tr:nth-child(even) {
+  background-color: #F8FAFC;
+}
+
+.chat-markdown tbody tr:hover {
+  background-color: #F1F5F9;
+}
+
+.chat-markdown hr {
+  border: 0;
+  border-top: 1px solid #E2E8F0;
+  margin-top: 0.85rem;
+  margin-bottom: 0.85rem;
+}
+
+.chat-markdown code {
+  background-color: #F1F5F9;
+  color: #E85426;
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.25rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.75rem;
+  border: 1px solid #E2E8F0;
+}
+
+.chat-markdown pre {
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  overflow-x: auto;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.chat-markdown pre code {
+  background-color: transparent;
+  padding: 0;
+  border: none;
+  color: #1E293B;
+}
+
+.chat-markdown blockquote {
+  border-left: 3px solid #E85426;
+  padding-left: 0.75rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-style: italic;
+  color: #7C2D12;
+  background-color: #FFF7ED;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  border-radius: 0 0.25rem 0.25rem 0;
+}

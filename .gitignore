@@ -1,0 +1,37 @@
+# Environments & Secrets
+.env
+.env.local
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node & Frontend
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Scratch & Temporary
+scratch/
+test_visual.py
+seed_collections_tasks.py
+sponsoriq.db
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
